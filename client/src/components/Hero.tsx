@@ -182,7 +182,7 @@ export default function Hero() {
 
             {/* Secondary — neutral ghost */}
             <a
-              href="mailto:placeholder@outlook.com"
+              href="mailto:officiallytofustudios@outlook.com"
               className="btn-press px-6 py-3 rounded font-semibold text-sm flex items-center gap-2"
               style={{
                 fontFamily: "'Space Grotesk', sans-serif",

@@ -95,7 +95,7 @@ export default function Navbar() {
             </button>
           ))}
           <a
-            href="mailto:placeholder@outlook.com"
+            href="mailto:officiallytofustudios@outlook.com"
             className="btn-press ml-2 px-4 py-1.5 text-sm font-medium rounded"
             style={{
               fontFamily: "'Space Grotesk', sans-serif",
@@ -153,7 +153,7 @@ export default function Navbar() {
               </button>
             ))}
             <a
-              href="mailto:placeholder@outlook.com"
+              href="mailto:officiallytofustudios@outlook.com"
               className="mt-3 py-2.5 px-4 text-sm font-medium text-center rounded"
               style={{
                 fontFamily: "'Space Grotesk', sans-serif",
