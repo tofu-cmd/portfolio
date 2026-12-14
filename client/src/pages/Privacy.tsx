@@ -8,7 +8,7 @@ import { ArrowLeft } from "lucide-react";
 import { Link } from "wouter";
 
 const LAST_UPDATED = "14 December 2026";
-const CONTACT_EMAIL = "officiallyshaundre@outlook.com";
+const CONTACT_EMAIL = "officiallytofustudios@outlook.com";
 
 const SECTIONS: { title: string; body: React.ReactNode }[] = [
   {
