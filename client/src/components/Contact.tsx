@@ -343,7 +343,10 @@ export default function Contact() {
             className="text-xs text-center"
             style={{ color: "oklch(0.38 0.01 255)", fontFamily: "'JetBrains Mono', monospace" }}
           >
-            // every problem has a solution · {new Date().getFullYear()}
+            // every problem has a solution · {new Date().getFullYear()} ·{" "}
+            <a href="/privacy" className="underline hover:text-white transition-colors duration-200">
+              privacy
+            </a>
           </p>
           <a
             href="https://github.com/tofu-cmd"
