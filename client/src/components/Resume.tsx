@@ -82,7 +82,7 @@ export default function Resume() {
 
           {/* Download CTA — amber accent */}
           <a
-            href="mailto:placeholder@outlook.com?subject=Resume Request — Shaundre"
+            href="mailto:officiallytofustudios@outlook.com?subject=Resume Request — Shaundre"
             className="btn-press flex items-center gap-2 px-5 py-2.5 rounded font-semibold text-sm"
             style={{
               fontFamily: "'Space Grotesk', sans-serif",
